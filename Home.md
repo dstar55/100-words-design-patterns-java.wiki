@@ -1,9 +1,9 @@
-Welcome to the 100-words-design-patterns-java wiki!
+# Welcome to the 100-words-design-patterns-java wiki!
 
-working with code
+## Working with code
 
 compile, build, test
-> mvn clean test
+`$ mvn clean test`
 
 generate documentation
 mvn clean site 
